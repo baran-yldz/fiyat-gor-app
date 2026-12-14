@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fiyat Gör</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="vendor/html5-qrcode.min.js" defer></script>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <span class="logo">Fiyat Gör</span>
+      <form id="search-form">
+        <input id="barcode-input" inputmode="numeric" aria-label="Barkod"
+               placeholder="Barkod girin..." autocomplete="off" required />
+        <button>Ara</button>
+      </form>
+    </header>
+
+    <section class="hero">
+      <h1>Fiyat Gör</h1>
+      <p>Barkodu okutun ya da yukarıdaki alana yazın.</p>
+      <button id="scan-button">Barkod Tara</button>
+      <button id="sync-button" class="secondary">Verileri Güncelle</button>
+      <p id="status" role="status"></p>
+    </section>
+
+    <main>
+      <p id="message">Henüz okuma yapılmadı.</p>
+      <div id="product" hidden>
+        <h2 id="product-name"></h2>
+        <p>Barkod: <strong id="product-barcode"></strong></p>
+        <div id="branches"></div>
+      </div>
+    </main>
+
+    <dialog id="key-dialog">
+      <form id="key-form">
+        <h2>Giriş</h2>
+        <label for="key-input">Erişim anahtarı</label>
+        <input id="key-input" type="password" autocomplete="current-password" required />
+        <p id="key-error" class="error" role="alert"></p>
+        <button>Giriş Yap</button>
+      </form>
+    </dialog>
+
+    <dialog id="scan-dialog">
+      <div id="reader"></div>
+      <button id="stop-button">Kapat</button>
+    </dialog>
+  </body>
+</html>

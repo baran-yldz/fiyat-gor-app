@@ -1,0 +1,32 @@
+:root { --accent: #d84315; --accent-dark: #b23610; --soft: #fff7f2; --line: #f2c7a4; --text: #3b2a18; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100dvh; font-family: system-ui, sans-serif; color: var(--text); background: var(--soft); }
+button { padding: 10px 18px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { background: var(--accent-dark); }
+button:disabled { opacity: .6; cursor: wait; }
+input { width: 100%; padding: 10px; border: 1px solid #b9a594; border-radius: 8px; font: inherit; }
+[hidden] { display: none !important; }
+
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #fff; box-shadow: 0 2px 6px rgb(0 0 0 / .1); }
+.logo { color: var(--accent); font-size: 1.2rem; font-weight: 700; white-space: nowrap; }
+header form { display: flex; gap: 8px; flex: 1; max-width: 380px; }
+
+.hero { padding: 36px 16px; text-align: center; color: #fff; background: linear-gradient(135deg, #3b2a18, #8d3a16); }
+.hero h1 { font-size: 2.2rem; }
+.hero p { margin: 8px 0 18px; }
+.hero .secondary { background: transparent; box-shadow: inset 0 0 0 2px #fff; }
+.hero #status { min-height: 1.4em; margin: 16px 0 0; }
+
+main { max-width: 1100px; margin: 0 auto; padding: 20px 16px; }
+#message { padding: 20px; border-radius: 10px; background: #fff; text-align: center; font-weight: 600; }
+#product h2 { margin-bottom: 4px; }
+#branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+.branch { padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.branch .price { margin: 6px 0; color: var(--accent); font-size: 1.4rem; font-weight: 700; }
+
+dialog { width: min(92vw, 480px); margin: auto; padding: 24px; border: 0; border-radius: 12px; color: var(--text); }
+dialog::backdrop { background: rgb(0 0 0 / .7); }
+#key-form { display: grid; gap: 12px; }
+#reader { margin-bottom: 12px; }
+#stop-button { width: 100%; }
+.error { color: #b3261e; }
